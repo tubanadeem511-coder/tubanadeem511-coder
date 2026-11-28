@@ -1,170 +1,251 @@
 <div align="center">
 
-# 👋 Hi, I'm **Tuba Nadeem**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B20,100:00C853&height=220&section=header&text=TUBA%20NADEEM&fontSize=52&fontColor=00E676&fontAlignY=42&desc=VIBE%20ENGINEER%20%7C%20AI-ASSISTED%20DEVELOPER&descSize=17&descColor=00C853&descAlignY=62" width="100%"/>
 
-### ⚡ Vibe Engineer &nbsp;•&nbsp; 🤖 AI-Assisted Developer &nbsp;•&nbsp; 📊 AI & Data Science &nbsp;•&nbsp; 🎨 Creative Technologist
+<br>
 
-**I build intelligent, practical and visually engaging digital products.**
+### `AI` &nbsp; `ENGINEERING` &nbsp; `DATA` &nbsp; `DESIGN`
 
-From AI-powered applications and smart systems to data-driven dashboards and creative digital experiences.
+**I build intelligent digital products that turn ideas into real-world solutions.**
 
-<br/>
+<br>
 
 <a href="https://github.com/tubanadeem511-coder">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_MY_WORK-00C853?style=for-the-badge&logo=github&logoColor=000000"/>
 </a>
+&nbsp;
 <a href="https://www.linkedin.com/in/tuba-nadeem-25a463384/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/CONNECT_WITH_ME-00C853?style=for-the-badge&logo=linkedin&logoColor=000000"/>
 </a>
+&nbsp;
 <a href="https://www.behance.net/tubanadeem1">
-  <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" />
+<img src="https://img.shields.io/badge/MY_DESIGN_WORK-00C853?style=for-the-badge&logo=behance&logoColor=000000"/>
 </a>
 
-<br/><br/>
+<br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0891B2&height=120&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00C853&height=3&section=header" width="55%"/>
 
 </div>
 
 ---
 
-## 🚀 What I Do
+<div align="center">
+
+## `01` — WHO I AM
+
+</div>
+
+I’m **Tuba Nadeem**, a Vibe Engineer and AI-Assisted Developer focused on building **AI-powered applications, intelligent systems, data-driven products, and creative digital experiences**.
+
+My work brings together four areas:
+
+**Vibe Engineering** → **Artificial Intelligence** → **Data** → **Design**
+
+I enjoy taking an idea from **concept → development → testing → real product**.
+
+---
+
+<div align="center">
+
+## `02` — WHAT I BUILD
 
 <table>
 <tr>
-<td width="50%">
 
-### 🤖 AI & Vibe Engineering
+<td align="center" width="25%">
 
-- AI-assisted application development
-- AI agents & intelligent workflows
-- Generative AI integrations
-- API-driven solutions
-- Automation
-- Real-world AI products
+### `01`
+
+## 🤖
+
+**AI PRODUCTS**
+
+AI applications  
+AI assistants  
+Generative AI  
+Intelligent workflows
+
+</td>
+
+<td align="center" width="25%">
+
+### `02`
+
+## ⚡
+
+**VIBE ENGINEERING**
+
+AI-assisted development  
+Rapid prototyping  
+Automation  
+API integration
 
 </td>
 
-<td width="50%">
+<td align="center" width="25%">
 
-### 🎨 Technology + Design
+### `03`
 
-- Interactive web experiences
-- UI/UX thinking
-- Data visualization
-- Graphic design
-- Product presentation
-- User-focused interfaces
+## 📊
+
+**DATA PRODUCTS**
+
+EDA  
+Dashboards  
+Data visualization  
+Interactive insights
 
 </td>
+
+<td align="center" width="25%">
+
+### `04`
+
+## 🎨
+
+**CREATIVE TECH**
+
+UI/UX  
+Visual design  
+Branding  
+Digital experiences
+
+</td>
+
 </tr>
 </table>
 
----
-
-## 🧠 Tech Stack
-
-### ⚡ AI & Development
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_API-02569B?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-</p>
-
-### 🧠 AI / Data Science
-
-<p>
-<img src="https://img.shields.io/badge/Generative_AI-412991?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI_Agents-0F766E?style=flat-square"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/EDA-0891B2?style=flat-square"/>
-</p>
-
-### 🎨 Design
-
-<p>
-<img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white"/>
-<img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white"/>
-<img src="https://img.shields.io/badge/UI%2FUX-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/Graphic_Design-EC4899?style=flat-square"/>
-</p>
+</div>
 
 ---
 
-# 🌟 Featured Projects
+<div align="center">
+
+## `03` — MY TOOLKIT
+
+### ⚡ AI & ENGINEERING
+
+<img src="https://skillicons.dev/icons?i=python,js,react,nodejs,git,github&theme=dark"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/GENERATIVE_AI-00C853?style=for-the-badge&logoColor=000000"/>
+<img src="https://img.shields.io/badge/AI_AGENTS-00C853?style=for-the-badge&logoColor=000000"/>
+<img src="https://img.shields.io/badge/API_INTEGRATION-00C853?style=for-the-badge&logoColor=000000"/>
+<img src="https://img.shields.io/badge/AUTOMATION-00C853?style=for-the-badge&logoColor=000000"/>
+
+<br><br>
+
+### 📊 DATA & ANALYTICS
+
+<img src="https://img.shields.io/badge/PANDAS-00C853?style=for-the-badge&logo=pandas&logoColor=000000"/>
+<img src="https://img.shields.io/badge/NUMPY-00C853?style=for-the-badge&logo=numpy&logoColor=000000"/>
+<img src="https://img.shields.io/badge/EDA-00C853?style=for-the-badge&logoColor=000000"/>
+<img src="https://img.shields.io/badge/STREAMLIT-00C853?style=for-the-badge&logo=streamlit&logoColor=000000"/>
+
+<br><br>
+
+### 🎨 DESIGN
+
+<img src="https://img.shields.io/badge/ADOBE_ILLUSTRATOR-00C853?style=for-the-badge&logo=adobeillustrator&logoColor=000000"/>
+<img src="https://img.shields.io/badge/ADOBE_PHOTOSHOP-00C853?style=for-the-badge&logo=adobephotoshop&logoColor=000000"/>
+<img src="https://img.shields.io/badge/UI%2FUX-00C853?style=for-the-badge&logoColor=000000"/>
+<img src="https://img.shields.io/badge/VISUAL_DESIGN-00C853?style=for-the-badge&logoColor=000000"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## `04` — SELECTED WORK
+
+### BUILDING FOR REAL-WORLD PROBLEMS
+
+</div>
 
 <table>
 <tr>
 
 <td width="50%" valign="top">
 
-## 🏙️ SolveKey
+<div align="center">
 
-**AI-Powered Smart City Management System**
+## 🏙️ SOLVEKEY
 
-A civic technology platform that helps citizens report, track and manage local issues with AI-powered features.
+### `AI-POWERED SMART CITY`
 
-**Built with**
+</div>
 
-`AI` `Web Development` `Node.js` `React` `APIs`
+An AI-powered civic platform designed to help citizens **report, track and manage local issues** through intelligent digital services.
 
-**Key Features**
+<br>
 
-- 🤖 AI Civic Assistant
-- 📍 Location-based reporting
-- 📝 Smart complaint reporting
-- 🔎 Intelligent search
-- 📊 Issue tracking
-- 📱 PWA experience
+**WHAT MAKES IT SPECIAL**
 
-<br/>
+`AI Assistant`  
+`Civic Reporting`  
+`Smart Search`  
+`Location Features`  
+`Issue Tracking`  
+`PWA`
+
+<br>
+
+<div align="center">
 
 <a href="https://solve-key.vercel.app/map">
-<img src="https://img.shields.io/badge/🚀%20Live_Demo-0891B2?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-00C853?style=for-the-badge&logoColor=000000"/>
 </a>
 
+<br><br>
+
 <a href="https://github.com/tubanadeem511-coder/SolveKey">
-<img src="https://img.shields.io/badge/💻%20Repository-0F172A?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-000000?style=for-the-badge&logo=github&logoColor=00C853"/>
 </a>
+
+</div>
 
 </td>
 
 <td width="50%" valign="top">
 
-## 📱 Global Mobile Phone EDA
+<div align="center">
 
-**Interactive Data Analysis Dashboard**
+## 📱 GLOBAL MOBILE PHONE EDA
 
-An exploratory data analysis project that turns global mobile phone data into interactive visual insights.
+### `INTERACTIVE DATA PRODUCT`
 
-**Built with**
+</div>
 
-`Python` `Pandas` `EDA` `Streamlit`
+An interactive data science project that transforms global mobile phone data into **visual insights and an easy-to-explore dashboard**.
 
-**Key Features**
+<br>
 
-- 📊 Interactive dashboard
-- 📈 Data visualization
-- 🔍 Exploratory analysis
-- 📱 Mobile industry insights
-- 🌐 Web-based presentation
+**WHAT IT DELIVERS**
 
-<br/>
+`Exploratory Analysis`  
+`Interactive Dashboard`  
+`Data Visualization`  
+`Industry Insights`  
+`Streamlit App`
+
+<br>
+
+<div align="center">
 
 <a href="https://global-mobile-phone-eda-tubanadeem.streamlit.app/">
-<img src="https://img.shields.io/badge/🚀%20Live_Demo-0891B2?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-00C853?style=for-the-badge&logoColor=000000"/>
 </a>
 
+<br><br>
+
 <a href="https://github.com/tubanadeem511-coder/Global-Mobile-Phone-EDA">
-<img src="https://img.shields.io/badge/💻%20Repository-0F172A?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-000000?style=for-the-badge&logo=github&logoColor=00C853"/>
 </a>
+
+</div>
 
 </td>
 
@@ -173,111 +254,165 @@ An exploratory data analysis project that turns global mobile phone data into in
 
 ---
 
-## 🔭 Currently Exploring
+<div align="center">
+
+## `05` — HOW I BUILD
+
+</div>
+
+<table>
+<tr>
+
+<td align="center" width="25%">
+
+### 💡
+**IDEA**
+
+Understand the problem and define the goal.
+
+</td>
+
+<td align="center" width="25%">
+
+### ⚡
+**BUILD**
+
+Turn the idea into a working solution.
+
+</td>
+
+<td align="center" width="25%">
+
+### 🧪
+**TEST**
+
+Check functionality, usability and real-world behavior.
+
+</td>
+
+<td align="center" width="25%">
+
+### 🚀
+**IMPROVE**
+
+Refine the product and make it better.
+
+</td>
+
+</tr>
+</table>
+
+<div align="center">
+
+### **THINK → BUILD → TEST → IMPROVE**
+
+</div>
+
+---
+
+<div align="center">
+
+## `06` — CODE × AI × DESIGN
+
+### **Where engineering meets creativity.**
+
+</div>
+
+I don't see **technology and design as separate worlds**.
+
+My technical work focuses on building systems that solve problems, while my design background helps me think about **how those solutions look, feel and communicate**.
+
+**Engineering** + **Artificial Intelligence** + **Data** + **Design**
+
+→ **Digital products with purpose.**
+
+---
+
+<div align="center">
+
+## `07` — CURRENTLY EXPLORING
+
+<img src="https://img.shields.io/badge/VIBE_ENGINEERING-00C853?style=for-the-badge&logoColor=000000"/>
+<img src="https://img.shields.io/badge/AI_AGENTS-00C853?style=for-the-badge&logoColor=000000"/>
+<img src="https://img.shields.io/badge/GENERATIVE_AI-00C853?style=for-the-badge&logoColor=000000"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/AI_AUTOMATION-00C853?style=for-the-badge&logoColor=000000"/>
+<img src="https://img.shields.io/badge/FULL_STACK_AI-00C853?style=for-the-badge&logoColor=000000"/>
+<img src="https://img.shields.io/badge/CREATIVE_TECH-00C853?style=for-the-badge&logoColor=000000"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## `08` — GITHUB ACTIVITY
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=tubanadeem511-coder&show_icons=true&hide_border=true&bg_color=000000&title_color=00C853&icon_color=00E676&text_color=00C853&ring_color=00C853" width="48%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tubanadeem511-coder&layout=compact&hide_border=true&bg_color=000000&title_color=00C853&text_color=00C853" width="40%"/>
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=tubanadeem511-coder&background=000000&hide_border=true&ring=00C853&fire=00E676&currStreakLabel=00C853&sideLabels=00C853&currStreakNum=00E676&sideNums=00E676&dates=00C853" width="70%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## `09` — THE DIRECTION
 
 ```text
-AI Agents              ████████████████████░
-Vibe Engineering       ███████████████████░░
-Generative AI          ██████████████████░░░
-AI-Assisted Development███████████████████░░
-Data Science           ████████████████░░░░
-Creative Technology    ███████████████████░░
+AI ENGINEERING
+      ↓
+AI AGENTS
+      ↓
+INTELLIGENT SYSTEMS
+      ↓
+FULL-STACK AI APPLICATIONS
+      ↓
+CREATIVE TECHNOLOGY
 ```
 
-> Building, testing, learning and improving through real-world projects.
-
----
-
-## 💡 My Building Philosophy
-
-<div align="center">
-
-### **Think → Build → Test → Improve**
-
-</div>
-
-I believe good technology should not only **work** — it should also be **useful, understandable and enjoyable to use**.
-
-My approach combines technical problem-solving with creativity and user experience.
-
----
-
-## 🎨 The Creative Side
-
-Before and alongside technology, **design has been an important part of my skill set.**
-
-I bring that creative mindset into the products I build through:
-
-**Visual Design** • **UI/UX** • **Branding** • **Presentation** • **User Experience**
-
-This combination allows me to look at a product from both sides:
-
-> **How should it work?**  
-> **How should it feel?**
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=tubanadeem511-coder&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tubanadeem511-coder&layout=compact&theme=transparent&hide_border=true" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=tubanadeem511-coder&theme=transparent&hide_border=true" />
+### **Building today for the technology of tomorrow.**
 
 </div>
 
 ---
 
-## 🌱 What I'm Working Toward
-
-Building stronger expertise in:
-
-**AI Engineering** → **Agentic Systems** → **Full-Stack AI Applications** → **Intelligent Automation**
-
-while continuing to combine technology with **creative design and user experience**.
-
----
-
-## 🤝 Let's Connect
-
 <div align="center">
+
+# `LET'S BUILD SOMETHING.`
+
+### AI • ENGINEERING • DATA • DESIGN
+
+<br>
 
 <a href="https://www.linkedin.com/in/tuba-nadeem-25a463384/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-00C853?style=for-the-badge&logo=linkedin&logoColor=000000"/>
 </a>
 
 <a href="https://www.behance.net/tubanadeem1">
-<img src="https://img.shields.io/badge/Behance-View%20My%20Work-1769FF?style=for-the-badge&logo=behance&logoColor=white"/>
+<img src="https://img.shields.io/badge/BEHANCE-00C853?style=for-the-badge&logo=behance&logoColor=000000"/>
 </a>
 
 <a href="https://github.com/tubanadeem511-coder">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-00C853?style=for-the-badge&logo=github&logoColor=000000"/>
 </a>
 
+<br><br>
+
+### **Tuba Nadeem**
+`Vibe Engineer • AI-Assisted Developer`
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,50:003B20,100:000000&height=140&section=footer" width="100%"/>
+
 </div>
-
-<br/>
-
-<div align="center">
-
-### ✨ **Building ideas into real-world solutions.**
-
-**Tuba Nadeem**
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:164E63,100:0F172A&height=100&section=footer" width="100%" />
-
-<!--
-Profile README crafted for Tuba Nadeem.
-Vibe Engineering • AI • Data Science • Creative Technology
--->
